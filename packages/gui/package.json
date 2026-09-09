@@ -29,7 +29,7 @@
     "@starknt/shutdown-handler-napi": "^0.0.3",
     "@starknt/sysproxy": "^0.0.3",
     "@vscode/sudo-prompt": "^9.3.2",
-    "adm-zip": "^0.5.17",
+    "adm-zip": "^0.6.0",
     "ant-design-vue": "^4.2.6",
     "archiver": "^7.0.1",
     "core-js": "^3.49.0",
@@ -47,7 +47,7 @@
     "vue-router": "^4.6.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.0",
+    "@babel/core": "^8.0.1",
     "@babel/plugin-syntax-jsx": "^7.28.6",
     "@vue/babel-helper-vue-jsx-merge-props": "^1.4.0",
     "@vue/babel-preset-jsx": "^1.4.0",
@@ -55,7 +55,7 @@
     "@vue/cli-service": "^5.0.9",
     "concurrently": "^8.2.2",
     "cross-env": "^7.0.3",
-    "electron": "^41.3.0",
+    "electron": "^41.10.3",
     "electron-builder": "^26.8.1",
     "electron-builder-squirrel-windows": "26.8.1",
     "electron-icon-builder": "^2.0.1",
